@@ -4,7 +4,7 @@ services:
   # Weatherstation system
   system:
     container_name: system
-    image: docker.io/sdsomegaport/system:0.0.159
+    image: docker.io/sdsomegaport/system:0.0.160
     restart: on-failure
     privileged: true
     network_mode: "host"
