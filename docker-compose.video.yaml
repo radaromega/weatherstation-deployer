@@ -17,7 +17,7 @@ services:
   # Net cam support
   net_cam:
     container_name: net_cam
-    image: sdsomegaport/net_cam:0.0.18
+    image: docker.io/sdsomegaport/net_cam:0.0.18
     restart: on-failure
     network_mode: "host"
     volumes:
