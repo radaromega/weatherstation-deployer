@@ -30,7 +30,7 @@ services:
   # Reverse proxy
   caddy:
     container_name: caddy
-    image: gcr.io/cycloneport/caddy:0.0.1
+    image: docker.io/sdsomegaport/caddy:0.0.1
     restart: on-failure
     network_mode: "host"
 

@@ -4,7 +4,7 @@ services:
   # DHCP for private lan
   lan:
     container_name: "lan-${INTERFACE}"
-    image: gcr.io/cycloneport/lan:0.0.1
+    image: docker.io/sdsomegaport/lan:0.0.1
     restart: on-failure
     privileged: true
     network_mode: "host"
