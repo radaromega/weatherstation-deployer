@@ -1,4 +1,4 @@
 {
-    "version": "2.0.157",
-    "notes": "2.0.157 CycloneTunnel SSH timeout traces"
+    "version": "2.0.158",
+    "notes": "2.0.158 Enable Tailscale from RadarOmega Device Settings"
 }
