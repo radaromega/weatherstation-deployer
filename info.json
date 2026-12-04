@@ -1,4 +1,4 @@
 {
-    "version": "2.0.153",
-    "notes": "2.0.153 CycloneTunnel relay trust and diagnostics"
+    "version": "2.0.154",
+    "notes": "2.0.154 CycloneTunnel web console through the fleet device listener"
 }
