@@ -1,4 +1,4 @@
 {
-    "version": "2.0.158",
-    "notes": "2.0.158 Enable Tailscale from RadarOmega Device Settings"
+    "version": "2.0.160",
+    "notes": "2.0.160 CycloneTunnel port 443 pilot"
 }
