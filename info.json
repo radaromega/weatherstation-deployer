@@ -1,4 +1,4 @@
 {
-    "version": "2.0.154",
-    "notes": "2.0.154 CycloneTunnel web console through the fleet device listener"
+    "version": "2.0.155",
+    "notes": "2.0.155 CycloneTunnel device tunnels over TCP 22"
 }
